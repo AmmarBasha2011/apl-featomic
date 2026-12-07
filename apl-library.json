@@ -2,7 +2,7 @@
   "name": "featomic",
   "package": "featomic",
   "version": "1.0.0",
-  "title": "مكتبة featomic — مكتبة featomic للغة APL للغة APL",
+  "title": "مكتبة featomic للغة APL",
   "description": "مكتبة featomic للغة APL. كلمات عربية للغة APL تلف حزمة featomic.",
   "entry": "featomic_funcs.py",
   "license": "PSF-2.0",
