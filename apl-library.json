@@ -1,20 +1,20 @@
 {
-  "name": "featomic",
-  "package": "featomic",
-  "version": "1.0.0",
-  "title": "مكتبة featomic للغة APL",
-  "description": "مكتبة featomic للغة APL. كلمات عربية للغة APL تلف حزمة featomic.",
-  "entry": "featomic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "featomic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "featomic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-featomic"
+ "name": "featomic",
+ "package": "featomic",
+ "version": "1.0.0",
+ "title": "مكتبة featomic للغة APL",
+ "description": "حساب تمثيلات للأنظمة الذرية بأسماء عربية: أساس الضرب التنسوري وقنواته.",
+ "entry": "featomic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "featomic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "featomic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-featomic"
 }
